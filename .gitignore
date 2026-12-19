@@ -1,0 +1,17 @@
+/*
+!/README.md
+!/assets/
+!/assets/**
+!/commands/
+!/commands/**
+!/config.js
+!/index.js
+!/lib/
+!/lib/**
+!/main.js
+!/package.json
+!/railway.json
+!/settings.js
+**/*.bak
+**/*.bak2
+**/*.bak*
