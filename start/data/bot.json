@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "256746223422@s.whatsapp.net": {
+      "autoTyping": "true",
+      "autorecording": "false",
+      "autoreact": "false",
+      "prefix": "",
+      "antidelete": "private",
+      "antiedit": "private",
+      "autoviewstatus": "true",
+      "autoreactstatus": "true",
+      "AI_CHAT": "true",
+      "ANTIVIEWONCE": "true",
+      "botname": "DOLPHIN MD"
+    },
+    "254110442027@s.whatsapp.net": {
+      "autoviewstatus": "true"
+    }
+  },
+  "sudo_users": {},
+  "group_settings": {
+    "256746223422@s.whatsapp.net": {
+      "120363434293111557@g.us": {
+        "antilinkmode": "warn",
+        "antilink": "false"
+      },
+      "120363407318729628@g.us": {
+        "antilinkmode": "warn",
+        "antilink": "true",
+        "muted_members": "[]"
+      }
+    }
+  }
+}
